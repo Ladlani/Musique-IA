@@ -546,7 +546,7 @@ plus complexes selon l'avancement.
 \end{itemize}
     \subsection{Répartition des tâches et responsabilités}
 
-    Nous avons d’abord travaillé ensemble sur la première expérience, le réseau neuronal simple. Ensuite, Nabil s’est penché sur la représentation musicale à l’aide de fichiers MIDI, tandis que le reste du 
+    Nous avons d'abord travaillé ensemble sur la première expérience, le réseau neuronal simple. Ensuite, Nabil s'est penché sur la représentation musicale à l'aide de fichiers MIDI, tandis que le reste du 
     groupe a travaillé en commun sur la deuxième expérience avec DistilBERT. Pour le rapport, nous nous sommes réparti les sections, puis nous avons collaboré à la mise au point de la structure finale.
 
 
@@ -657,14 +657,28 @@ algorithmiques ou techniques}
 
 
     \subsection{Difficultés rencontres et problèmes restant à résoudre}
-    La première difficulté que nous avons rencontrée aura été d’assimiler tous les nouvelles notions indispensables au bon déroulement de ce projet, le fonctionnement d’un réseau de neurones, qu’est qu’un transformer. 
-    La principale difficulté fût de réflechir à comment passer d’un transformer sur des textes à un transformer sur des mélodies.
+    La première difficulté que nous avons rencontrée aura été d'assimiler tous les nouvelles notions indispensables au bon déroulement de ce projet, le fonctionnement d'un réseau de neurones, qu'est qu'un transformer. 
+    La principale difficulté fût de réflechir à comment passer d'un transformer sur des textes à un transformer sur des mélodies.
     % Responsable : Eoghan.
     % Partie à compléter.
 
-    \subsection{Tâches à réaliser à l'issue du Sprint 1}
+    \subsection{Tâches pour le prochain sprint}
 
-    % Partie à compléter.
+    Les premières tâches visent à jeter les bases du modèle à partir d'un cas simplifié :
+
+\begin{itemize}[itemsep=3pt]
+
+    \item Définir un premier vocabulaire réduit de notes, avec les tokens spéciaux nécessaires (\texttt{\textless PAD\textgreater}, \texttt{\textless BOS\textgreater}).
+
+    \item Écrire le tokenizer, c'est-à-dire la conversion bidirectionnelle entre les notes et les identifiants de tokens.
+
+    \item Construire un générateur aléatoire de mélodies suivant une règle simple, afin de disposer rapidement de données d'entraînement.
+
+    \item Construire un premier Transformer minimal, composé uniquement d'un décodeur, avec Keras, et vérifier qu'il apprend à prédire la note suivante à partir de ces données.
+
+\end{itemize}
+
+    Une fois ces bases validées, nous enrichirons la représentation (durées, silences), puis nous passerons à un véritable ensemble de données MIDI.
 
     % Préciser les usages de l'intelligence artificielle
     % et leurs finalités conformément aux indications
