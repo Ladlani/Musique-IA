@@ -6,7 +6,7 @@
 \usepackage{courier}
 \usepackage{tikz}
 \usepackage[french]{babel}
-\usepackage[margin=1cm]{geometry}
+\usepackage[margin=1cm,footskip=0.6cm]{geometry}
 \usepackage{xcolor}
 \usepackage{pgfgantt}
 \usepackage{lmodern}
@@ -28,9 +28,9 @@
 \definecolor{smF}{HTML}{D9ECD6}\definecolor{smD}{HTML}{8FB08A}
 \definecolor{datF}{HTML}{E9E9E9}\definecolor{datD}{HTML}{9A9A9A}
 \definecolor{blocF}{HTML}{F2F2F2}
-\definecolor{ex}{HTML}{1F4E8C}     
-\definecolor{gen}{HTML}{C58B00}   
-\definecolor{train}{HTML}{2A8A8F}  
+\definecolor{ex}{HTML}{1F4E8C}
+\definecolor{gen}{HTML}{C58B00}
+\definecolor{train}{HTML}{2A8A8F}
 \definecolor{warn}{HTML}{B03A2E}
 \definecolor{note}{HTML}{555555}
 
@@ -158,12 +158,12 @@ exm/.style={anchor=west, align=left, font=\footnotesize\ttfamily, text=ex},
 
 \vspace{5pt}
 
-        La réunion Zoom était un enseignement introductif sur les 
-        notions fondamentales de l'apprentissage automatique et de 
-        l'apprentissage profond, telles que les réseaux de neurones, 
-        la descente de gradient, la forward/back propagation, les 
-        Transformers, les embeddings et le mécanisme d'attention. 
-        À la suite de cette réunion, l'encadrant nous a transmis 
+        La réunion Zoom était un enseignement introductif sur les
+        notions fondamentales de l'apprentissage automatique et de
+        l'apprentissage profond, telles que les réseaux de neurones,
+        la descente de gradient, la forward/back propagation, les
+        Transformers, les embeddings et le mécanisme d'attention.
+        À la suite de cette réunion, l'encadrant nous a transmis
         les ressources nécessaires à la création de notre réseau.
 
 \vspace{4pt}
@@ -177,18 +177,16 @@ exm/.style={anchor=west, align=left, font=\footnotesize\ttfamily, text=ex},
 \vspace{5pt}
 
 
-        Plusieurs échanges ont été effectués sur Discord, à l'oral 
-        ainsi qu'à l'écrit, pour mieux comprendre les mécanismes 
-        de validation utilisés lors de la création de notre réseau. 
-        Nous avons également mis en place le dépôt GitHub. Notre 
-        encadrant a validé notre premier notebook et notre démarche 
-        d'apprentissage, puis nous a orientés vers l'expérimentation 
-        d'un Transformer. Il nous a également transmis un script de 
-        génération audio et des pistes pour établir le cahier des 
+        Plusieurs échanges ont été effectués sur Discord, à l'oral
+        ainsi qu'à l'écrit, pour mieux comprendre les mécanismes
+        de validation utilisés lors de la création de notre réseau.
+        Nous avons également mis en place le dépôt GitHub. Notre
+        encadrant a validé notre premier notebook et notre démarche
+        d'apprentissage, puis nous a orientés vers l'expérimentation
+        d'un Transformer. Il nous a également transmis un script de
+        génération audio et des pistes pour établir le cahier des
         charges et le diagramme de Gantt prévisionnel.
 
-        % Ajouter le lien du notebook :
-        % \href{URL}{Premier modèle}
 
     \vspace{4pt}
 
@@ -200,21 +198,28 @@ exm/.style={anchor=west, align=left, font=\footnotesize\ttfamily, text=ex},
 \end{itemize}
 
 \vspace{5pt}
-        Cette réunion a permis de poursuivre le cadrage du projet 
-        et d'échanger sur les attentes des futurs sprints ainsi que 
-        sur la planification des prochaines étapes du projet. 
-        L'encadrant a également validé le travail effectué ce jour 
+        Cette réunion a permis de poursuivre le cadrage du projet
+        et d'échanger sur les attentes des futurs sprints ainsi que
+        sur la planification des prochaines étapes du projet.
+        L'encadrant a également validé le travail effectué ce jour
         sur les Transformers et le notebook réalisé par le groupe.
 
-        % Ajouter le lien du notebook :
-        % \href{URL}{Expérimentation DistilBERT}
+\textbf{Vendredi 18 décembre 2026}
+\begin{itemize}[nosep]
+    \item 16 h : Finalisation du rapport.
+\end{itemize}
+
+\vspace{5pt}
+    Après la mini-soutenance, nous avons fait valider notre rapport par l'encadrant avec quelques conseils de sa part qui nous ont permis de comprendre
+    et faire des légères modifications sur la partie "Cahier des charges".
+
 
     \subsection{Objectifs fixés pour le Sprint 1}
 
-    Acquérir les bases théoriques et pratiques des réseaux de 
-    neurones et des Transformers. Effectuer de premières 
-    expérimentations, réfléchir à l'adaptation des notions 
-    acquises à la génération de séquences musicales et définir 
+    Acquérir les bases théoriques et pratiques des réseaux de
+    neurones et des Transformers. Effectuer de premières
+    expérimentations, réfléchir à l'adaptation des notions
+    acquises à la génération de séquences musicales et définir
     les grandes étapes du projet.
 
 % ============================================================
@@ -225,30 +230,27 @@ exm/.style={anchor=west, align=left, font=\footnotesize\ttfamily, text=ex},
 \section{Cahier des charges}
 
     \subsection{Contexte et Problématique}
-    
+
     Les modèles Transformer sont aujourd'hui surtout connus pour leur utilisation dans les modèles de langage, comme ChatGPT. Leur fonctionnement repose sur la capacité à traiter une suite d'éléments en tenant compte de ce qui précède pour deviner la suite. On peut voir une mélodie un peu de la même façon : c'est une séquence ordonnée dans laquelle chaque note dépend en partie des notes qui la précèdent.
-    Dans ce contexte, la problématique consiste à voir comment adapter et entraîner un petit modèle Transformer pour qu'il apprenne progressivement des structures musicales à partir de séquences de notes plutôt que de texte, afin de générer de nouvelles mélodies variées et écoutables.
-    
+    Dans ce contexte, la problématique consiste à proposer un modèle de type Transformer  pour d'une part apprendre progressivement des structures musicales à partir
+    de séquences de notes plutôt que de texte et d'autre part  générer de nouvelles mélodies variées.
     \subsection{Objectifs}
 
 \begin{itemize}
 
-    \item Construire et entraîner un petit modèle Transformer capable
-    d'apprendre à partir de séquences musicales
-    \emph{après avoir pris en main son fonctionnement sur un premier
-    modèle simple pour du texte} et de comprendre ce qu'il retient
-    des notions de base comme les embeddings et le mécanisme d'attention.
+    \item Construire et entraîner un modèle Transformer capable
+    d'apprendre à partir de séquences musicales, après avoir compris son fonctionnement sur un premier
+    modèle simple appliqué au texte et étudié les notions de base comme les
+    embeddings et le mécanisme d’attention.
 
     \item Trouver et analyser un jeu de données de mélodies
     \emph{notes, durées, silences, notamment via des fichiers MIDI},
     puis définir une représentation sous forme de séquences de tokens
     adaptée à la musique.
 
-    \item Générer de nouvelles mélodies ou compléter des débuts
-    existants sous une forme écoutable, et mener différentes
-    expérimentations \emph{taille des données, paramètres du modèle,
-    longueur des séquences} pour évaluer la variété des résultats
-    par rapport aux données d'entraînement.
+    \item Générer de nouvelles mélodies ou compléter des débuts de mélodies existantes,
+    sous une forme que l’on pourra écouter. Réaliser différentes expérimentations
+    pour évaluer la diversité des mélodies générées par rapport aux données d’entraînement.
 
 \end{itemize}
 
@@ -295,8 +297,7 @@ plus complexes selon l'avancement.
 
 \begin{itemize}
 
-    \item L'utilisation d'un système génératif déjà tout fait
-    à la place de notre propre modèle.
+    \item L'utilisation d'un modèle existant de génération musicale plutôt que d'entraîner notre propre modèle
 
     \item La recherche de compositions de niveau professionnel
     au détriment de la compréhension du modèle.
@@ -323,15 +324,16 @@ plus complexes selon l'avancement.
     \item L'entraînement du modèle sur ces séquences pour qu'il
     apprenne à prédire la note suivante.
 
-    \item La génération de nouvelles mélodies ou la complétion
-    d'un début de morceau qu'on lui donne en entrée.
+    \item La génération de mélodies à partir d'une amorce musicale
+    fournie en entrée, en prédisant successivement les notes suivantes
+    à partir du contexte précédent.
 
     \item L'export et la lecture audio pour pouvoir écouter
     directement ce que le modèle produit.
 
     \item De quoi faire varier facilement certains paramètres
-    (taille du jeu de données, réglages du modèle, longueur des
-    séquences) pour lancer nos tests et comparer les résultats.
+    \texttt{(taille du jeu de données, réglages du modèle, longueur des
+    séquences)} pour lancer nos tests et comparer les résultats.
 
 \end{itemize}
 
@@ -342,9 +344,6 @@ plus complexes selon l'avancement.
     \item Générer plusieurs suites différentes à partir d'un même
     début de mélodie.
 
-    \item Ajouter le paramètre de température pour jouer sur le
-    degré de variation pendant la génération.
-
     \item Pouvoir écouter les mélodies générées avec différents
     instruments.
 
@@ -353,7 +352,7 @@ plus complexes selon l'avancement.
 
 \end{itemize}
 
-    
+
 
     \subsection{Principales difficultés algorithmiques et techniques}
 \begin{itemize}
@@ -367,7 +366,7 @@ plus complexes selon l'avancement.
     \item \textbf{Trouver la bonne tokenisation musicale :}
     pour du texte, c'est assez simple, on découpe en caractères
     ou en mots. En musique, une mélodie regroupe plusieurs infos
-    en même temps (hauteur des notes, durées, silences). Trouver
+    en même temps \texttt{(hauteur des notes, durées, silences)}. Trouver
     une représentation en tokens qui reste simple à apprendre
     pour un petit modèle sans perdre l'essentiel de la structure
     musicale n'est pas évident.
@@ -409,15 +408,15 @@ plus complexes selon l'avancement.
 
     \item \textbf{Réseaux de neurones classiques :}
     Fonctionnement d'un modèle d'apprentissage,
-    découpage de données \texttt{train,test,validation},EarlyStopping qui
+    découpage de données \texttt{(train,test,validation)},EarlyStopping qui
     répond à la problématique du surapprentissage,
-    Cross-Validation qui améliore la précision du modèle.
+    Cross-Validation qui permet d'obtenir une estimation plus robuste des performances.
 
     \item \textbf{Transformers DistilBERT :}
     Tokenization et Embedding permettant la conversion de
     données brutes \texttt{texte} en token numérique et vecteur
     adapté au modèle. L'attention spécialise les vecteurs par
-    rapport à son contextee et permet la prediction.
+    rapport à son contexte et permet la prédiction.
 
     \item \textbf{Fichiers MIDI :}
     étudier la représentation des notes et des informations musicales.
@@ -428,33 +427,32 @@ plus complexes selon l'avancement.
 
 \begin{itemize}[itemsep=6pt]
 
-    \item \textbf{Solutions 1 :} Réseau de neurones / Transformer ?
+    \item \textbf{Solution 1 :} Réseau de neurones / Transformer ?
 
     \textbf{Choix 1 :} Le transformer est nettement plus adapté
-    aux traitements séquentielles
+    aux traitements séquentiels.
 
     \item \textbf{Solution 2 :} Transformer Encodeur / Décodeur ?
 
-    \textbf{Choix 2 :} Pour généner des notes progressivement,
-    nous avons besoin du transformer encodeur only, le transformeur
-    décodeur \texttt{distilBERT} effectue quant à lui des tâches
-    de classification
+    \textbf{Choix 2 :} Pour générer des notes progressivement,
+    nous avons besoin du transformer décodeur-only, le transformeur
+    encodeur-only \texttt{DistilBERT} effectue quant à lui des tâches
+    de classification.
 
-    \item \textbf{Solution 3 :} Audio brut / MIDI
+    \item \textbf{Solution 3 :} Audio brut / MIDI ?
 
     \textbf{Choix 3 :} Le MIDI permet de manipuler directement
     les informations musicales sans traiter un signal audio complexe.
 
-    \item \textit{En attente de validation}
-
-    \textbf{Solution 4 :} Modèle pré-entraîné / modèle entraîné
-    par nous-mêmes
+    \item \textbf{Solution 4 :} Modèle pré-entraîné / modèle entraîné par nous-mêmes ?
 
     \textbf{Choix 4 :} Le premier sert à l'apprentissage des concepts,
     le second correspond à l'objectif du projet.
 
 \end{itemize}
-    \subsection{Architcture logicielle et schéma}
+    \subsection{Architecture logicielle et schéma}
+\vspace{5pt}
+    \begin{center}
     \begin{tikzpicture}[x=0.018cm, y=-0.018cm]
 \def\cx{250}
 
@@ -517,12 +515,13 @@ plus complexes selon l'avancement.
   \node[rotate=-90, font=\scriptsize\bfseries, text=note] at (496,{(\ya+\yb)/2}) {\lab};
 }
 \end{tikzpicture}
-    
+\end{center}
+\vspace{5pt}
 
-\section{Étude et conception}
+\section{Organisation du projet}
         \subsection{Méthodes de travail}
 
-        Pour ce premier sprint, nous avons tous commencé par les mêmes 
+        Pour ce premier sprint, nous avons tous commencé par les mêmes
         lectures et la même première expérience, afin que chacun comprenne les bases. Nous avons envoyé l'avancement de nos travaux à notre superviseur pour obtenir ses commentaires.
 
         \subsection{Outils utilisés}
@@ -546,14 +545,14 @@ plus complexes selon l'avancement.
 \end{itemize}
     \subsection{Répartition des tâches et responsabilités}
 
-    Nous avons d'abord travaillé ensemble sur la première expérience, le réseau neuronal simple. Ensuite, Nabil s'est penché sur la représentation musicale à l'aide de fichiers MIDI, tandis que le reste du 
+    Nous avons d'abord travaillé ensemble sur la première expérience, le réseau neuronal simple. Ensuite, Nabil s'est penché sur la représentation musicale à l'aide de fichiers MIDI, tandis que le reste du
     groupe a travaillé en commun sur la deuxième expérience avec DistilBERT. Pour le rapport, nous nous sommes réparti les sections, puis nous avons collaboré à la mise au point de la structure finale.
 
 
     \subsection{Diagramme de Gantt}
-    Par soucis de taille et de qualité nous avons préféré commit sur GitHub.
+    Par souci de taille et de qualité nous avons préféré commit sur GitHub. \\
     Lien du Diagramme : \url{https://github.com/Ladlani/Musique-IA/blob/main/Gantt_Projet_Musique_IA.png}
-    
+
 
 % ============================================================
 % 5. BILAN DU SPRINT 1
@@ -574,17 +573,16 @@ pré-entraîné. Une synthèse de la théorie étudiée a également été
 réalisée et ajoutée sur GitHub.
 
 Ces travaux pratiques nous ont permis de nous poser les bonnes
-questions quant à la réelle conception de notre projet musical. //phrase qui depndra de M Poncelet ahaha
+questions quant à la réelle conception de notre projet musical.
 
 
-    % Responsable : Baptiste.
-    % Comparer les objectifs fixés par l'encadrant
-    % avec le travail effectivement réalisé.
+
 
 \subsection{Présentation et analyse des premiers résultats
 algorithmiques ou techniques}
 
     \subsubsection{Conception d'un premier réseau de neurones}
+    Travail effectué : \url{https://github.com/Ladlani/Musique-IA/blob/main/Premier_Model.ipynb}
 
     Nous avons dans un premier temps réalisé un réseau de neurones
     (voir notebook \texttt{Premier\_Model.ipynb}). Nous avons utilisé
@@ -610,6 +608,7 @@ algorithmiques ou techniques}
     une accuracy obtenue de 0,955.
 
     \subsubsection{Expérimentation d'un Transformer}
+    Travail effectué : \url{https://github.com/Ladlani/Musique-IA/blob/main/experience_distilbert.ipynb}
 
     Dans un second temps, nous avons expérimenté avec l'encodeur
     DistilBERT (voir notebook \texttt{experience\_distilbert.ipynb})
@@ -636,12 +635,13 @@ algorithmiques ou techniques}
     ce qui montre que le contexte a été pris en compte et transmis
     aux représentations vectorielles des tokens par le Transformer.
 
+
     \subsection{Contributions individuelles}
 
 \begin{itemize}[itemsep=3pt]
 
     \item \textbf{Nabil AMZERT :}
-    Notebook Réseau de neurones, rapport midi
+    Notebook Réseau de neurones, rapport MIDI
 
     \item \textbf{Eoghan GAUTHIER :}
     Notebook Réseau de neurones, Notebook Transformers
@@ -651,16 +651,15 @@ algorithmiques ou techniques}
 
     \item \textbf{Baptiste SEGHIER :}
     Notebook Réseau de neurones, Notebook Transformers,
-    Création fichier sur la théorie fondamentales post-projet
+    Création d'un fichier sur la théorie fondamentale post-projet
 
 \end{itemize}
 
 
-    \subsection{Difficultés rencontres et problèmes restant à résoudre}
-    La première difficulté que nous avons rencontrée aura été d'assimiler tous les nouvelles notions indispensables au bon déroulement de ce projet, le fonctionnement d'un réseau de neurones, qu'est qu'un transformer. 
-    La principale difficulté fût de réflechir à comment passer d'un transformer sur des textes à un transformer sur des mélodies.
-    % Responsable : Eoghan.
-    % Partie à compléter.
+    \subsection{Difficultés rencontrées et problèmes restant à résoudre}
+    La première difficulté que nous avons rencontrée aura été d'assimiler toutes les nouvelles notions indispensables au bon déroulement de ce projet, le fonctionnement d'un réseau de neurones, qu'est qu'un transformer.
+    La principale difficulté fut de réfléchir à comment passer d'un transformer sur des textes à un transformer sur des mélodies.
+
 
     \subsection{Tâches pour le prochain sprint}
 
@@ -678,25 +677,7 @@ algorithmiques ou techniques}
 
 \end{itemize}
 
-    Une fois ces bases validées, nous enrichirons la représentation (durées, silences), puis nous passerons à un véritable ensemble de données MIDI.
+    Une fois ces bases validées, nous enrichirons la représentation \texttt{(durées, silences)}, puis nous passerons à un véritable ensemble de données MIDI.
 
-    % Préciser les usages de l'intelligence artificielle
-    % et leurs finalités conformément aux indications
-    % de notre encadrant.
-
-% ============================================================
-% ANNEXES FACULTATIVES
-% ============================================================
-
-% \clearpage
-% \appendix
-%
-% \section{Résultats expérimentaux complémentaires}
-%
-% \section{Ressources utilisées}
-
-% ============================================================
-% FIN DU DOCUMENT
-% ============================================================
 
 \end{document}
